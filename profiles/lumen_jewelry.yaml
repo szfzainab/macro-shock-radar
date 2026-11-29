@@ -1,0 +1,20 @@
+# A direct-to-consumer jewelry brand. Gold is the main input.
+name: Lumen Jewelry Co.
+description: DTC fine-jewelry brand, New York. Sells online in the US, UK and EU.
+home_currency: USD
+operating_margin: 0.15
+costs:
+  - signal: gold
+    label: Gold for 14k and 18k pieces
+    share_of_revenue: 0.32
+    pass_through: 0.35        # list prices are sticky; repricing happens twice a year
+  - signal: oil_wti
+    label: Shipping and packaging
+    share_of_revenue: 0.04
+    pass_through: 0.2
+markets:
+  - {name: United States, currency: USD, share_of_revenue: 0.62}
+  - {name: United Kingdom, currency: GBP, share_of_revenue: 0.18}
+  - {name: Eurozone, currency: EUR, share_of_revenue: 0.20}
+notifications:
+  min_priority: WATCH

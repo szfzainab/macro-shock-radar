@@ -1,0 +1,23 @@
+# A mid-size European road-freight forwarder. Fuel is its biggest variable cost.
+name: Atlas Freight GmbH
+description: Road-freight forwarder, Germany. 140 trucks, EU and UK lanes.
+home_currency: EUR
+operating_margin: 0.06
+costs:
+  - signal: oil_brent
+    label: Diesel for the truck fleet
+    share_of_revenue: 0.28
+    pass_through: 0.55        # fuel surcharges recover about half of price rises
+  - signal: natgas
+    label: Warehouse heating and power
+    share_of_revenue: 0.03
+    pass_through: 0.0
+markets:
+  - {name: Eurozone, currency: EUR, share_of_revenue: 0.70}
+  - {name: United Kingdom, currency: GBP, share_of_revenue: 0.20}
+  - {name: Switzerland, currency: CHF, share_of_revenue: 0.10}
+currency_costs: {GBP: 0.08}
+notifications:
+  min_priority: WATCH
+  high_pp: 1.0
+  critical_pp: 2.0

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.profile_edit.yaml
+.DS_Store

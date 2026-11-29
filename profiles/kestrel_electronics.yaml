@@ -1,0 +1,18 @@
+# A Singapore distributor buying in US$ and selling across Asia and the Gulf.
+name: Kestrel Electronics Pte Ltd
+description: B2B electronics distributor, Singapore. Buys in US$, sells across Asia and the Gulf.
+home_currency: SGD
+operating_margin: 0.09
+costs:
+  - signal: oil_brent
+    label: Air and sea freight
+    share_of_revenue: 0.06
+    pass_through: 0.3
+markets:
+  - {name: Singapore, currency: SGD, share_of_revenue: 0.25}
+  - {name: India, currency: INR, share_of_revenue: 0.25}
+  - {name: Japan, currency: JPY, share_of_revenue: 0.20}
+  - {name: Gulf (GCC), currency: USD, share_of_revenue: 0.30, oil_exporter: true}
+currency_costs: {USD: 0.72}    # inventory is bought in US$
+notifications:
+  min_priority: WATCH
